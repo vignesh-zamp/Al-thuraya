@@ -8,24 +8,31 @@ const getImage = (id: string) => PlaceHolderImages.find((img) => img.id === id);
 const teamMembers = [
   {
     id: "team-member-1",
-    name: "Karim Al-Fayed",
+    name: "Ahmed Mohammed Al Rashid",
     role: "Chairman & Co-Founder",
     nationality: "Emirati",
-    bio: "With over 20 years in international trade, Karim provides strategic direction and oversees major investment decisions.",
+    bio: "With over 20 years in international trade, Ahmed provides strategic direction and oversees major investment decisions.",
   },
   {
     id: "team-member-2",
-    name: "Fatima Al-Mansoori",
+    name: "Fatima Hassan Al Maktoum",
     role: "CEO & Co-Founder",
     nationality: "Emirati",
     bio: "An expert in supply chain logistics, Fatima manages the company's day-to-day operations and drives its expansion strategy.",
   },
   {
     id: "team-member-3",
-    name: "Johnathan Smith",
+    name: "Zeeshan Yasin Muhammad Yasin",
     role: "Chief Technology Officer",
-    nationality: "American",
-    bio: "Johnathan leads the technology division, focusing on sourcing cutting-edge components and developing enterprise solutions.",
+    nationality: "Pakistani",
+    bio: "Zeeshan leads the technology division, focusing on sourcing cutting-edge components and developing enterprise solutions.",
+  },
+  {
+    id: "team-member-4",
+    name: "Omar Khalid Al Suwaidi",
+    role: "Head of Global Sourcing",
+    nationality: "Emirati",
+    bio: "Omar leverages a vast global network to procure high-demand and specialized electronic components for our clients.",
   },
 ];
 
@@ -41,7 +48,7 @@ export function Team() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl items-start gap-8 py-12 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:gap-12 animate-in fade-in-0 slide-in-from-bottom-10 duration-1000 delay-200">
+        <div className="mx-auto grid max-w-5xl items-start gap-8 py-12 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 lg:gap-12 animate-in fade-in-0 slide-in-from-bottom-10 duration-1000 delay-200">
           {teamMembers.map((member) => {
             const memberImage = getImage(member.id);
             return (
