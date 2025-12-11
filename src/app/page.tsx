@@ -17,7 +17,9 @@ export default function Home() {
         >
           <div className="container px-4 md:px-6 animate-in fade-in-0 slide-in-from-bottom-10 duration-1000">
             <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
-              <MapSection />
+              <div className="flex flex-col justify-center space-y-4">
+                  <MapSection />
+              </div>
               <Contact />
             </div>
           </div>

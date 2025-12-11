@@ -23,6 +23,12 @@
       "description": "Portrait of a team member",
       "imageUrl": "https://images.unsplash.com/photo-1544168190-79c17527004f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY1NDUxNjg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "professional portrait"
+    },
+    {
+      "id": "map-placeholder",
+      "description": "A photo of Business Bay in Dubai",
+      "imageUrl": "https://images.unsplash.com/photo-1596574348422-52a114139b4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMGJheSUyMGR1YmFpfGVufDB8fHx8MTc2NTQ5NzMwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business bay"
     }
   ]
 }
