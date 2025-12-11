@@ -3,9 +3,13 @@
 import { APIProvider, Map, Marker } from "@vis.gl/react-google-maps";
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+
+const getImage = (id: string) => PlaceHolderImages.find((img) => img.id === id);
 
 export function MapSection() {
   const [apiKey, setApiKey] = useState<string | undefined>(undefined);
+  const mapPlaceholderImage = getImage("map-placeholder");
   
   useEffect(() => {
     // Client-side only check for env variable
@@ -38,14 +42,16 @@ export function MapSection() {
             </Map>
           </APIProvider>
         ) : (
-            <Image
-                src="/file2.jpg"
-                alt="Business Bay, Dubai"
-                data-ai-hint="business bay"
-                width={800}
-                height={600}
-                className="w-full h-full object-cover"
-            />
+            mapPlaceholderImage && (
+              <Image
+                  src={mapPlaceholderImage.imageUrl}
+                  alt={mapPlaceholderImage.description}
+                  data-ai-hint={mapPlaceholderImage.imageHint}
+                  width={800}
+                  height={600}
+                  className="w-full h-full object-cover"
+              />
+            )
         )}
       </div>
     </div>
